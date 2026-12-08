@@ -5,7 +5,7 @@ pip install -vvv requests
 pip install bs4
 pip install rich
 pip install requests termux-setup-storage
-git clone https://github.com/briancruz-crypto/hannahSpamShare
-cd hannahSpamShare
+git clone https://github.com/briancruz-crypto/auto-crate-pagesv2
+cd auto-creat-pagesv2
 git pull
-python spam_share.py
+python pageregister.py
